@@ -4,6 +4,8 @@ description: "Fishing the Trask River for coastal winter steelhead with BDC Guid
 published: 2026-11-02
 icon: steelhead
 tag: River guide
+cover: ../../assets/photos/trout-boat-seated.webp
+coverAlt: "Angler seated on a boat holding a silver fish"
 ---
 
 <!--

@@ -4,6 +4,8 @@ description: "Which Oregon fishing license, tags and endorsements you need for a
 published: 2026-11-17
 icon: compass
 tag: Rules and licenses
+cover: ../../assets/photos/guests-a.webp
+coverAlt: "Two anglers in life jackets posing with a fish"
 ---
 
 <!--

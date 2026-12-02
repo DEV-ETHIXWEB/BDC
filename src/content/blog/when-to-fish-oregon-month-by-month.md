@@ -4,6 +4,8 @@ published: 2026-10-08
 description: Which fish are running when, from winter steelhead through fall salmon and into crab season, so you can pick the month that suits what you want to catch.
 icon: calendar
 tag: Season guide
+cover: ../../assets/photos/chinook-gloves.webp
+coverAlt: "Angler in a camouflage cap holding a bright fish with a blue glove, boat and riverbank behind"
 ---
 
 <!--

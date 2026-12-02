@@ -4,6 +4,8 @@ description: A short packing list for a guided trip with BDC Guide Service, plus
 published: 2026-10-11
 icon: cooler
 tag: Trip prep
+cover: ../../assets/photos/salmon-seated.webp
+coverAlt: "Angler in a bucket hat seated on a boat holding a fish, a bridge in the distance"
 ---
 
 <!--

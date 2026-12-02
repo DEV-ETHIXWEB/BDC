@@ -4,6 +4,8 @@ description: "Steelhead drift fishing on the Sandy River with BDC Guide Service:
 published: 2026-11-02
 icon: steelhead
 tag: River guide
+cover: ../../assets/photos/alumaweld-drift-pair.webp
+coverAlt: "Two anglers fishing from an Alumaweld drift boat along a brushy bank"
 ---
 
 <!--

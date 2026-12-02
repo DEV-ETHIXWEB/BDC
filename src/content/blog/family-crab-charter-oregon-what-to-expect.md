@@ -4,6 +4,8 @@ description: "A family-friendly Dungeness crab charter in Oregon with Captain Cl
 published: 2026-11-17
 icon: dungenessCrab
 tag: Trip prep
+cover: ../../assets/photos/dungeness-crab.webp
+coverAlt: "Black bin heaped with Dungeness crab in front of wooden steps"
 ---
 
 <!--

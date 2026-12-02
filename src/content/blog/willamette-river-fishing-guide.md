@@ -4,6 +4,8 @@ description: "Fishing the Willamette River for spring Chinook with BDC Guide Ser
 published: 2026-11-02
 icon: salmon
 tag: River guide
+cover: ../../assets/photos/salmon-on-boat.webp
+coverAlt: "Angler standing on a boat holding a fish under a blue sky"
 ---
 
 <!--

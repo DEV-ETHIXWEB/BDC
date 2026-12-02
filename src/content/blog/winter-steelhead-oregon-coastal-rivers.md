@@ -4,6 +4,8 @@ description: "Winter steelhead run January to April on the Wilson, Trask, Nestuc
 published: 2026-11-19
 icon: steelhead
 tag: Season guide
+cover: ../../assets/photos/net-anglers.webp
+coverAlt: "Two anglers in waders lifting a fish with a landing net on a boat"
 ---
 
 <!--

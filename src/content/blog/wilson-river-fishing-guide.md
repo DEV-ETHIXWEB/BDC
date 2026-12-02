@@ -4,6 +4,8 @@ description: "Fishing the Wilson River for coastal winter steelhead with BDC Gui
 published: 2026-11-02
 icon: steelhead
 tag: River guide
+cover: ../../assets/photos/winter-steelhead.webp
+coverAlt: "Angler on a boat holding a fish, bare trees on the riverbank behind"
 ---
 
 <!--

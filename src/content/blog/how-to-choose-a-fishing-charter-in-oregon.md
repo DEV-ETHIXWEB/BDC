@@ -5,6 +5,8 @@ published: 2026-10-27
 icon: compass
 tag: Trip prep
 draft: true
+cover: ../../assets/photos/bdc-boat-on-water.webp
+coverAlt: "The BDC Guide Service sled under way on open water with other boats behind it"
 ---
 
 <!--

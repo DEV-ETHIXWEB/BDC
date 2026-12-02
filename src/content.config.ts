@@ -13,7 +13,7 @@ const isoDate = z
 
 const blog = defineCollection({
   loader: glob({ base: './src/content/blog', pattern: '**/*.md' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
     title: z.string().min(1).max(70),
     // Shown on the article index and used as the meta description, so keep it under ~160 characters.
     description: z.string().min(1).max(200),
@@ -28,6 +28,12 @@ const blog = defineCollection({
     tag: z.string().max(40).default('From the captain'),
     // A draft is built locally but left out of the index, the sitemap and search engines.
     draft: z.boolean().default(false),
+    // Card photo on the article index: a real BDC photo or the post's own graphic, path relative to
+    // the post, e.g. ../../assets/photos/steelhead-blue.webp. Posts without one keep the icon-only card.
+    cover: image().optional(),
+    coverAlt: z.string().max(160).optional(),
+    // Which part of the cover stays in the 16:9 card crop. 'top' suits graphics with a heading.
+    coverFocus: z.enum(['top', 'center']).optional(),
   }),
 });
 

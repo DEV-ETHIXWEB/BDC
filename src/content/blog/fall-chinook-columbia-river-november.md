@@ -4,6 +4,8 @@ description: "Fishing the Columbia in November? Chinook must be released from Bu
 published: 2026-11-17
 icon: salmon
 tag: Season guide
+cover: ../../assets/photos/catch-with-cargo-ship.webp
+coverAlt: "Angler in green rain gear holding a large fish, with a cargo ship on the water behind"
 ---
 
 <!--

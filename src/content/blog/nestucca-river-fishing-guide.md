@@ -4,6 +4,8 @@ description: "Fishing the Nestucca River for coastal steelhead with BDC Guide Se
 published: 2026-11-02
 icon: steelhead
 tag: River guide
+cover: ../../assets/photos/steelhead-riverbank.webp
+coverAlt: "Angler in a dark jacket crouching on a rocky riverbank with a silver fish"
 ---
 
 <!--

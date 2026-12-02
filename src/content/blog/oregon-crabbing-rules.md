@@ -4,6 +4,8 @@ description: "Who needs a shellfish license, how many Dungeness crab you can kee
 published: 2026-11-02
 icon: dungenessCrab
 tag: Rules and licenses
+cover: ../../assets/photos/oregon-coast.webp
+coverAlt: "Rugged Oregon coastline framed by a windswept tree"
 ---
 
 <!--

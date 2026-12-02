@@ -4,6 +4,8 @@ description: "Fishing the Clackamas River with BDC Guide Service: steelhead and 
 published: 2026-11-02
 icon: steelhead
 tag: River guide
+cover: ../../assets/photos/river-drift-boat-pair.webp
+coverAlt: "Two anglers standing in an Alumaweld drift boat on a wide river, one holding a fish"
 ---
 
 <!--

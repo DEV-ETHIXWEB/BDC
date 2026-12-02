@@ -5,6 +5,8 @@ published: 2026-10-28
 icon: sunrise
 tag: Trip prep
 draft: true
+cover: ../../assets/photos/young-angler-catch.webp
+coverAlt: "Young angler in camo and waders holding a large fish on the boat"
 ---
 
 <!--

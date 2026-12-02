@@ -1,23 +1,35 @@
 ---
 import '../styles/content-pages.css';
 import Icon from './Icon.astro';
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { ARTICLES, shortDate } from '../data/articles';
 
 // The index lists the two original .astro articles alongside every Markdown post in
-// src/content/blog, newest first. Drafts are left out.
+// src/content/blog, newest first. Drafts are left out. A post with a `cover` gets a photo card;
+// one without keeps the icon-only card, so a new post never breaks the grid.
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).map((p) => ({
   slug: p.id, title: p.data.title, description: p.data.description, published: p.data.published, icon: p.data.icon,
+  tag: p.data.tag, cover: p.data.cover, coverAlt: p.data.coverAlt ?? '', coverFocus: p.data.coverFocus,
 }));
-const items = [...ARTICLES, ...posts].sort((a, b) => b.published.localeCompare(a.published));
+const items = [...ARTICLES.map((a) => ({ ...a, tag: 'Article', coverFocus: undefined as 'top' | 'center' | undefined })), ...posts].sort((a, b) => b.published.localeCompare(a.published));
 ---
 <ul class="cp-arts" data-stagger>
-  {items.map((a) => (
+  {items.map((a, i) => (
     <li data-reveal="up">
-      <a class="cp-art" href={`/article/${a.slug}`}>
-        <span class="cp-art__ic"><Icon name={a.icon} size={26} /></span>
+      <a class:list={['cp-art', a.cover && 'cp-art--pic']} href={`/article/${a.slug}`}>
+        {a.cover ? (
+          <span class="cp-art__pic">
+            <span class="cp-art__frame">
+              <Image class:list={['cp-art__img', a.coverFocus === 'top' && 'cp-art__img--top']} src={a.cover} alt={a.coverAlt} widths={[420, 640, 900]} sizes="(min-width: 900px) 46vw, 92vw" loading={i < 2 ? 'eager' : 'lazy'} />
+            </span>
+            <span class="cp-art__ic"><Icon name={a.icon} size={26} /></span>
+          </span>
+        ) : (
+          <span class="cp-art__ic"><Icon name={a.icon} size={26} /></span>
+        )}
         <span class="cp-art__body">
-          <span class="cp-art__meta">Article<span aria-hidden="true"> · </span><time datetime={a.published}>{shortDate(a.published)}</time></span>
+          <span class="cp-art__meta">{a.tag}<span aria-hidden="true"> · </span><time datetime={a.published}>{shortDate(a.published)}</time></span>
           <h2 class="cp-art__t">{a.title}</h2>
           <span class="cp-art__d">{a.description}</span>
         </span>

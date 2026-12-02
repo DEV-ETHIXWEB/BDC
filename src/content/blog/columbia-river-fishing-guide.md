@@ -4,6 +4,8 @@ description: "Fishing the Columbia River with BDC Guide Service: big-water Chino
 published: 2026-11-02
 icon: salmon
 tag: River guide
+cover: ../../assets/photos/chinook-lake.webp
+coverAlt: "Angler in a cap holding a large silver fish on the water"
 ---
 
 <!--

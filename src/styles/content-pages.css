@@ -18,6 +18,23 @@
 .cp-art__d { color: var(--ink-soft); }
 .cp-art__go { display: inline-flex; align-items: center; gap: 6px; align-self: end; font-weight: 700; color: var(--navy-700); }
 @media (max-width: 599px) { .cp-art { grid-template-columns: auto minmax(0, 1fr); } .cp-art__go { grid-column: 2; } }
+/* Photo card: a real photo on top with a slow zoom on hover, the icon sits on the photo's lower edge. */
+.cp-art--pic { display: flex; flex-direction: column; gap: 0; padding: 0; overflow: hidden; }
+.cp-art__pic { position: relative; display: block; }
+.cp-art__frame { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--navy-800); }
+.cp-art__frame::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 26, 46, 0) 55%, rgba(8, 26, 46, 0.45) 100%); pointer-events: none; }
+.cp-art__img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transform: scale(1.01); transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.cp-art__img--top { object-position: center top; transform-origin: center top; }
+.cp-art--pic:hover .cp-art__img, .cp-art--pic:focus-visible .cp-art__img { transform: scale(1.07); }
+.cp-art--pic .cp-art__ic { position: absolute; z-index: 1; left: clamp(18px, 2.6vw, 28px); bottom: -26px; box-shadow: 0 0 0 4px #fff, 0 10px 20px -12px rgba(12, 44, 82, 0.6); transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.cp-art--pic:hover .cp-art__ic { transform: translateY(-3px); }
+.cp-art--pic .cp-art__body { padding: 40px clamp(18px, 2.6vw, 28px) 0; }
+.cp-art--pic .cp-art__t { font-size: clamp(1.5rem, 1.25rem + 0.8vw, 1.95rem); line-height: 1.05; }
+.cp-art--pic .cp-art__d { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cp-art--pic .cp-art__go { margin-top: auto; align-self: flex-end; padding: 14px clamp(18px, 2.6vw, 28px) clamp(18px, 2.4vw, 24px); }
+@media (prefers-reduced-motion: reduce) { .cp-art__img, .cp-art--pic .cp-art__ic { transition: none; } .cp-art--pic:hover .cp-art__img, .cp-art--pic:hover .cp-art__ic { transform: none; } }
+html[data-motion='reduce'] .cp-art__img, html[data-motion='reduce'] .cp-art--pic .cp-art__ic { transition: none; }
+html[data-motion='reduce'] .cp-art--pic:hover .cp-art__img, html[data-motion='reduce'] .cp-art--pic:hover .cp-art__ic { transform: none; }
 
 /* profile */
 .cp-prof { padding-bottom: clamp(28px, 5vw, 56px); }

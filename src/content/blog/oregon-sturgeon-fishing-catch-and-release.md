@@ -4,6 +4,9 @@ description: "Sturgeon fishing on the Columbia is catch-and-release most of the 
 published: 2026-12-02
 icon: fish
 tag: Rules and licenses
+cover: ../../assets/blog/sturgeon-fork-length.webp
+coverAlt: "Diagram of a white sturgeon showing how fork length is measured"
+coverFocus: top
 ---
 
 <!--

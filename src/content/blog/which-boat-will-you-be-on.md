@@ -4,6 +4,8 @@ published: 2026-10-05
 description: BDC Guide Service runs a 22 foot Willie Predator and a 16 foot Alumaweld drift boat. Which one you get depends on your group size and your target fish.
 icon: driftBoat
 tag: Trip prep
+cover: ../../assets/photos/alumaweld-boat.webp
+coverAlt: "Aluminium drift boat with Alumaweld lettering resting on a forest stream"
 ---
 
 <!--
